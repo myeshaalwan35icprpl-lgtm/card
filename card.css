@@ -1,0 +1,34 @@
+body {
+  font-family: lucida sans, sans-serif;
+  background-color:lightblue;
+  margin: 0;
+  padding: 0;
+}
+.card-container {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  background-color: pink;
+  border-radius: 10px;
+  box-shadow: 5px 5px 5px gray;
+  width: 300px;
+  padding: 20px;
+  text-align: center;
+}
+.card:hover {
+    background-color: white;
+    font-size: larger;
+    transform: scale(1.1);
+    transition: 0.3s;
+
+}
+.card img {
+    border-radius: 10px;
+    box-shadow: 5px 5px 5px pink;
+}
